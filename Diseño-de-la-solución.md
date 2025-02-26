@@ -1,0 +1,10 @@
+# Diseño de la solución 
+
+## Diagrama de caja negra
+![Imagen de WhatsApp 2025-02-19 a las 04 21 28_a90f9c8f](https://github.com/user-attachments/assets/675b640f-2016-4adf-8f9d-dd01b306d224)
+
+## Impacto ambiental y  acciones de mitigación 
+* No es invasivo con el medio ambiente.
+* No genera algún tipo de desecho durante su funcionamiento.
+* Permite ser un proyecto escalable para beneficio del medio ambiente como lo seria la inspección ambiental.
+* Revisión periódica de componentes electrónicos para hacer un cambio oportuno y gestionar adecuadamente los desechos.
