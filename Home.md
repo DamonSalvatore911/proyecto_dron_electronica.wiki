@@ -4,6 +4,7 @@
 * David Botero
 * Sebastian Yazo
 
+
 ## Descripción y/o Introducción
 Primeramente nuestro proyecto ha sido creado para ser una solución y una herramienta de desarrollo que permita ser util en varios ambitos. A nivel educativo nos ha permitido aprender sobre sistemas embebidos, integración de sensores, aerodinamica, programacion de un dron, protocolos de comunicación inalámbrica y el control del hardware en tiempo real lo que nos consierne un paso importante en la introduccion a tecnologias propias en la industria de la automatización y robótica. 
 
