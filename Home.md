@@ -15,3 +15,6 @@ Otros aspectos importantes que nos interesa tratar son la reduccion de costos y 
 * Comunicación inalámbrica 
 * Accesibilidad
 * Control
+* Accesibilidad
+* Rendimiento
+* Escalable
