@@ -21,6 +21,8 @@ Diseñar, desarrollar y poner en funcionamiento un dron económico que a su vez 
 ## Alcance 
 Nuestro proyecto esta dirigido a estudiantes de ingeniería que deseen crear algún proyecto que se pueda valer de la utilidad de un dron, pero que por cuestiones económicas deseen buscar una alternativa que sea tanto funcional como accesible.
 
+## Cronograma
+![image](https://github.com/user-attachments/assets/3ced3eb8-3fd5-48d5-8aff-57337d169d7c)
 
 
  
