@@ -2,6 +2,10 @@
 ## Esquema de pines ESP32-S3-ZERO
 ![image](https://github.com/user-attachments/assets/bc334d7f-1ac0-4e62-ae03-7771c13f72d5)
 
+## Dibujo de conexiones entre componentes
+![image](https://github.com/user-attachments/assets/779a46a3-ffde-4e36-940b-38cf218e2937)
+
+
 ## DRV8833 Motor Driver Pinout
 ![image](https://github.com/user-attachments/assets/0c09fedd-5560-4ed8-a34d-d44fb8d5a6fa)
 
