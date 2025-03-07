@@ -18,3 +18,9 @@ Otros aspectos importantes que nos interesa tratar son la reduccion de costos y 
 * Accesibilidad
 * Rendimiento
 * Escalable
+
+LINK SUSTENTACION PROYECTO https://www.youtube.com/watch?v=Ya-ZyR0SBp0
+
+## Imagen proyecto final
+![Imagen de WhatsApp 2025-03-07 a las 14 26 51_af719698](https://github.com/user-attachments/assets/c5e9bddb-dc38-4ab6-ac3a-b8de91679b01)
+
