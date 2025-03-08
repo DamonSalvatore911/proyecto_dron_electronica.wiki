@@ -1,7 +1,7 @@
 # Diseño e implementación electrónica
 ## Diseño de la PCB en KiCAD
 ![Imagen de WhatsApp 2025-03-07 a las 22 43 02_e9ce4ac9](https://github.com/user-attachments/assets/944798aa-c63b-4ca3-b99c-507b4b2a0e39)
-![Imagen de WhatsApp 2025-03-07 a las 22 40 32_a6d3c9c1](https://github.com/user-attachments/assets/2e5e24ac-169a-435e-ba98-b39c649d42b6)
+
 
 
 ## Esquematico del proyecto realizado en KiCAD
