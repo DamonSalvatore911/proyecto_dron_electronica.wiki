@@ -5,14 +5,11 @@
 
 
 ## Esquematico del proyecto realizado en KiCAD
-![Imagen de WhatsApp 2025-03-06 a las 18 15 06_d317c67b](https://github.com/user-attachments/assets/dfdfa4b4-d6ee-4ac9-ac78-4e8d9bf9d2f6)
+<img width="474" alt="image" src="https://github.com/user-attachments/assets/3424b82a-a346-4188-96e4-a238e1cddc38" />
 
-## Esquema de pines Arduino NANO v.3
-![image](https://github.com/user-attachments/assets/215bd5a0-2cea-4a0f-909c-489d46de6632)
+## Esquema de pines ESP32
+![image](https://github.com/user-attachments/assets/15393ee3-71e8-462c-82c8-601863ab610d)
 
-
-## Esquema de pines ESP32-S3-ZERO
-![image](https://github.com/user-attachments/assets/bc334d7f-1ac0-4e62-ae03-7771c13f72d5)
 
 ## Dibujo de conexiones entre componentes
 ![image](https://github.com/user-attachments/assets/779a46a3-ffde-4e36-940b-38cf218e2937)
