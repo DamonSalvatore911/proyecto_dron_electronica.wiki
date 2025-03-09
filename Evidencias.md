@@ -14,3 +14,9 @@ Durante las clases de la asignatura de Taller de Ingeniería Electrónica en el 
 ![Imagen de WhatsApp 2025-03-04 a las 15 44 06_84001eb0](https://github.com/user-attachments/assets/fe19ac64-612a-488d-9edc-a6933727dd75)
 ![Imagen de WhatsApp 2025-03-04 a las 15 44 06_f4cf6864](https://github.com/user-attachments/assets/1b6f3a86-beeb-4ecd-bc61-4786bc07d887)
 ![Imagen de WhatsApp 2025-03-04 a las 15 44 06_bac787c7](https://github.com/user-attachments/assets/cacbf666-c5d8-4fd3-854e-bc506862890c)
+![Imagen de WhatsApp 2025-03-08 a las 19 53 06_14231604](https://github.com/user-attachments/assets/84d40dc3-5e6a-43d2-bd2b-c5331ff72ae1)
+![Imagen de WhatsApp 2025-03-08 a las 19 52 08_4f3b088e](https://github.com/user-attachments/assets/6aad7c19-5fa6-411f-84a3-6fa65bdd2b84)
+![Imagen de WhatsApp 2025-03-08 a las 19 33 23_6c9b3356](https://github.com/user-attachments/assets/e3e467dc-3273-428a-8e64-00ac96b019eb)
+
+![Imagen de WhatsApp 2025-03-07 a las 14 26 53_1bc41a5a](https://github.com/user-attachments/assets/eae206d1-e37f-46fe-acf0-6a42611ecd8f)
+
